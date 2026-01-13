@@ -1,0 +1,31 @@
+# Neovim specific
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Plugin manager
+lazy-lock.json
+
+# LSP and plugin data (these are managed locally)
+plugin/
+after/
+
+# Session files
+*.vim
+Session.vim
+.session/
+
+# Backup files
+*~
+*.backup
+*.bak
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
